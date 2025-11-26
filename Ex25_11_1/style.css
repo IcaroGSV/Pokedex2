@@ -1,0 +1,177 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    margin: 0;
+    padding-top: 50px;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 90%;
+    max-width: 400px;
+}
+
+h1 {
+    color: #cc0000; /* Vermelho Pokémon */
+    margin-bottom: 20px;
+}
+
+.search-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+#pokemon-input {
+    flex-grow: 1;
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+#search-button {
+    padding: 10px 15px;
+    background-color: #3b4cca; /* Azul Pokémon */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+#search-button:hover {
+    background-color: #2a3c9e;
+}
+
+.pokemon-card {
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #fff;
+    min-height: 150px; /* Para manter o layout estável */
+    text-align: left;
+}
+
+/* Estilos para o Pokémon */
+.pokemon-card h2 {
+    text-transform: capitalize;
+    color: #3b4cca;
+    margin-top: 0;
+}
+
+.pokemon-card img {
+    max-width: 100px;
+    height: auto;
+    display: block;
+    margin: 10px auto;
+}
+
+.pokemon-card p {
+    margin: 5px 0;
+}
+
+h4 {
+    color: #0300cc; 
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+#history-list {
+    list-style: none;
+    margin-top: 10px;
+    padding: 0;
+}
+ 
+#history-list li {
+    margin: 5px 0;
+}
+
+
+h5 {
+    color: #29cc00; 
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+/* --- CONTAINER QUE ENVOLVE TODA A LISTA --- */
+/* (Baseado na estrutura 'full-width-list' sugerida no passo anterior para expandir a lista) */
+.full-width-list {
+    max-width: 900px; /* Largura máxima para a lista */
+    width: 90%;
+    margin: 50px auto; /* Centraliza */
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+
+/* --- LAYOUT DA GRADE --- */
+#pokemon-list {
+    /* Ativa o layout de grade */
+    display: grid; 
+    /* Define colunas: 
+       auto-fit: cria tantas colunas quanto couberem, 
+       minmax: cada coluna tem no mínimo 150px e no máximo 1 fração (1fr) do espaço */
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); 
+    gap: 20px; /* Espaçamento entre os cards */
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+#pokemon-list .pokemon-card {
+    min-height: auto; /* Remove a altura mínima forçada do card de busca */
+    text-align: center; /* Centraliza o conteúdo (imagem, nome, id) */
+    padding: 10px;
+    border: 1px solid #ddd;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+}
+
+#pokemon-list .pokemon-card:hover {
+    transform: translateY(-5px); /* Efeito ao passar o mouse */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+#pokemon-list .pokemon-card img {
+    max-width: 80px; /* Tamanho da imagem na grade */
+    height: auto;
+    margin: 0 auto 5px auto; /* Centraliza e adiciona margem inferior */
+}
+
+#pokemon-list .pokemon-card p {
+    color: #666; 
+    font-size: 0.9em;
+    margin: 0;
+}
+
+#pokemon-list .pokemon-card h3 {
+    text-transform: capitalize;
+    color: #3b4cca;
+    font-size: 1.1em;
+    margin: 5px 0 0 0;
+}
+
+/* Estilo para o botão de Carregar Mais */
+#load-more-btn {
+    padding: 10px 20px;
+    background-color: #cc0000; 
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+    margin-top: 10px;
+}
